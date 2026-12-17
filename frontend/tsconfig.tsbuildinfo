@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/i18n.ts","./src/main.tsx","./src/components/confirmdialog.tsx","./src/components/layout.tsx","./src/lib/api.ts","./src/pages/adminpage.tsx","./src/pages/eligibilitypage.tsx","./src/pages/faqpage.tsx","./src/pages/grpage.tsx","./src/pages/homepage.tsx","./src/pages/studentpage.tsx","./src/pages/updatespage.tsx"],"version":"5.9.3"}
