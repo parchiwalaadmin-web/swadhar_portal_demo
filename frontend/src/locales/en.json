@@ -25,7 +25,9 @@
     "cardFaqDesc": "Answers to common student questions.",
     "cardStudentTitle": "Student Portal",
     "cardStudentDesc": "Personal login & past 3 years bank transactions.",
-    "importantNotices": "Important Notices"
+    "importantNotices": "Important Notices",
+    "mascotName": "Swadhar Mitra — Your Student Guide",
+    "mascotAlt": "Swadhar Mitra student mentor character illustration"
   },
   "updates": {
     "title": "Notices & Updates",
@@ -99,6 +101,10 @@
     "loggingIn": "Signing in...",
     "logoutBtn": "Sign Out",
     "demoHint": "Demo Student: 9876543210 / Student@123",
+    "guideTitle": "What you can check after signing in",
+    "guideItem1": "Past 3 years of installments & bank transactions with UTR",
+    "guideItem2": "Application status & document verification updates",
+    "guideItem3": "Download CSV or print your official payment statement",
     "welcomeStudent": "Welcome,",
     "studentCode": "Student Code",
     "appStatus": "Application Status",

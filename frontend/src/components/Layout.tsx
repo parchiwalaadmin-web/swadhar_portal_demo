@@ -78,7 +78,7 @@ export function Layout({ sections, user, children }: LayoutProps) {
                 lang,
                 hero?.title_mr,
                 hero?.title_en,
-                lang === 'mr' ? 'स्वाधार विद्यार्थी सेवा पोर्टल' : 'Swadhar Student Service Portal'
+                lang === 'mr' ? 'स्वाधार मित्र' : 'Swadhar Mitra'
               )}
             </h1>
             <p>
@@ -126,7 +126,7 @@ export function Layout({ sections, user, children }: LayoutProps) {
               lang,
               footer?.title_mr,
               footer?.title_en,
-              lang === 'mr' ? 'स्वाधार विद्यार्थी सेवा पोर्टल' : 'Swadhar Student Service Portal'
+              lang === 'mr' ? 'स्वाधार मित्र' : 'Swadhar Mitra'
             )}
           </strong>
           <br />

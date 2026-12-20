@@ -172,68 +172,90 @@ export function StudentPage({ user, onLoginSuccess, onLogout }: StudentPageProps
           </div>
         </div>
 
-        <div className="box" style={{ maxWidth: 520 }}>
-          <h3 id="student-login-heading" style={{ marginTop: 0, color: 'var(--navy)' }}>
-            {t('student.loginHeading')}
-          </h3>
-          <form onSubmit={handleLogin}>
-            <div className="field">
-              <label htmlFor="student-mobile">{t('student.mobileLabel')}</label>
-              <input
-                id="student-mobile"
-                name="mobile"
-                type="text"
-                inputMode="tel"
-                autoComplete="username"
-                autoCorrect="off"
-                autoCapitalize="none"
-                spellCheck={false}
-                enterKeyHint="next"
-                required
-                value={mobile}
-                onChange={(e) => setMobile(e.target.value)}
-                placeholder={t('student.mobilePlaceholder')}
-              />
-            </div>
-
-            <div className="field">
-              <label htmlFor="student-password">{t('student.passwordLabel')}</label>
-              <div className="password-row">
+        <div className="grid2">
+          <div className="box">
+            <h3 id="student-login-heading" style={{ marginTop: 0, color: 'var(--navy)' }}>
+              {t('student.loginHeading')}
+            </h3>
+            <form onSubmit={handleLogin}>
+              <div className="field">
+                <label htmlFor="student-mobile">{t('student.mobileLabel')}</label>
                 <input
-                  id="student-password"
-                  name="password"
-                  type={showPassword ? 'text' : 'password'}
-                  autoComplete="current-password"
-                  enterKeyHint="done"
+                  id="student-mobile"
+                  name="mobile"
+                  type="text"
+                  inputMode="tel"
+                  autoComplete="username"
+                  autoCorrect="off"
+                  autoCapitalize="none"
+                  spellCheck={false}
+                  enterKeyHint="next"
                   required
-                  value={password}
-                  onChange={(e) => setPassword(e.target.value)}
-                  placeholder={t('student.passwordPlaceholder')}
+                  value={mobile}
+                  onChange={(e) => setMobile(e.target.value)}
+                  placeholder={t('student.mobilePlaceholder')}
                 />
-                <button
-                  type="button"
-                  className="btn secondary"
-                  aria-pressed={showPassword}
-                  onClick={() => setShowPassword((v) => !v)}
-                >
-                  {showPassword ? t('student.hidePassword') : t('student.showPassword')}
-                </button>
               </div>
-            </div>
 
-            {loginError && (
-              <div className="result error" role="alert" style={{ marginBottom: 12 }}>
-                {loginError}
+              <div className="field">
+                <label htmlFor="student-password">{t('student.passwordLabel')}</label>
+                <div className="password-row">
+                  <input
+                    id="student-password"
+                    name="password"
+                    type={showPassword ? 'text' : 'password'}
+                    autoComplete="current-password"
+                    enterKeyHint="done"
+                    required
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                    placeholder={t('student.passwordPlaceholder')}
+                  />
+                  <button
+                    type="button"
+                    className="btn secondary"
+                    aria-pressed={showPassword}
+                    onClick={() => setShowPassword((v) => !v)}
+                  >
+                    {showPassword ? t('student.hidePassword') : t('student.showPassword')}
+                  </button>
+                </div>
               </div>
-            )}
 
-            <button type="submit" className="btn" disabled={loggingIn}>
-              {loggingIn ? t('student.loggingIn') : t('student.loginBtn')}
-            </button>
-            <p className="smallnote" style={{ marginTop: 10 }}>
-              {t('student.demoHint')}
-            </p>
-          </form>
+              {loginError && (
+                <div className="result error" role="alert" style={{ marginBottom: 12 }}>
+                  {loginError}
+                </div>
+              )}
+
+              <button type="submit" className="btn" disabled={loggingIn}>
+                {loggingIn ? t('student.loggingIn') : t('student.loginBtn')}
+              </button>
+              <p className="smallnote" style={{ marginTop: 10 }}>
+                {t('student.demoHint')}
+              </p>
+            </form>
+          </div>
+
+          <div className="box login-guide">
+            <figure className="mascot-figure">
+              <img
+                src="/swadhar-mitra.jpg"
+                alt={t('home.mascotAlt')}
+                width={156}
+                height={156}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption className="mascot-badge">{t('home.mascotName')}</figcaption>
+            </figure>
+            <h3 style={{ margin: '4px 0 0', color: 'var(--navy)' }}>{t('student.guideTitle')}</h3>
+            <ul>
+              <li>{t('student.guideItem1')}</li>
+              <li>{t('student.guideItem2')}</li>
+              <li>{t('student.guideItem3')}</li>
+            </ul>
+          </div>
         </div>
       </section>
     );

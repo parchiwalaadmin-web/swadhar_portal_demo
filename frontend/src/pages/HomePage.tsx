@@ -16,36 +16,50 @@ export function HomePage({ sections, pinnedNotices }: HomePageProps) {
   return (
     <section aria-labelledby="home-welcome-heading">
       <div className="welcome">
-        <h2 id="home-welcome-heading">
-          {pickLang(
-            lang,
-            welcome?.title_mr,
-            welcome?.title_en,
-            lang.startsWith('en')
-              ? 'Welcome to the Swadhar Scheme Information Center'
-              : 'स्वाधार योजना माहिती केंद्रात आपले स्वागत आहे'
-          )}
-        </h2>
-        <p>
-          {pickLang(
-            lang,
-            welcome?.body_mr,
-            welcome?.body_en,
-            lang.startsWith('en')
-              ? 'Notices, preliminary eligibility criteria, FAQs, Government Resolutions, and 3-year student bank transactions are available here.'
-              : 'स्वाधार योजनेविषयी सूचना, प्राथमिक पात्रता निकष, वारंवार विचारले जाणारे प्रश्न, शासन निर्णय आणि मागील ३ वर्षांचे बँक व्यवहार येथे उपलब्ध आहेत.'
-          )}
-        </p>
-        <p className="smallnote">
-          {pickLang(
-            lang,
-            welcome?.note_mr,
-            welcome?.note_en,
-            lang.startsWith('en')
-              ? 'For official eligibility and benefits, relevant Government Resolutions and department notices are final.'
-              : 'अधिकृत पात्रता व लाभासाठी संबंधित शासन निर्णय आणि विभागाच्या अद्ययावत सूचनाच अंतिम मानाव्यात.'
-          )}
-        </p>
+        <div className="welcome-grid">
+          <div className="welcome-copy">
+            <h2 id="home-welcome-heading">
+              {pickLang(
+                lang,
+                welcome?.title_mr,
+                welcome?.title_en,
+                lang.startsWith('en')
+                  ? 'Welcome to the Swadhar Scheme Information Center'
+                  : 'स्वाधार योजना माहिती केंद्रात आपले स्वागत आहे'
+              )}
+            </h2>
+            <p>
+              {pickLang(
+                lang,
+                welcome?.body_mr,
+                welcome?.body_en,
+                lang.startsWith('en')
+                  ? 'Notices, preliminary eligibility criteria, FAQs, Government Resolutions, and 3-year student bank transactions are available here.'
+                  : 'स्वाधार योजनेविषयी सूचना, प्राथमिक पात्रता निकष, वारंवार विचारले जाणारे प्रश्न, शासन निर्णय आणि मागील ३ वर्षांचे बँक व्यवहार येथे उपलब्ध आहेत.'
+              )}
+            </p>
+            <p className="smallnote">
+              {pickLang(
+                lang,
+                welcome?.note_mr,
+                welcome?.note_en,
+                lang.startsWith('en')
+                  ? 'For official eligibility and benefits, relevant Government Resolutions and department notices are final.'
+                  : 'अधिकृत पात्रता व लाभासाठी संबंधित शासन निर्णय आणि विभागाच्या अद्ययावत सूचनाच अंतिम मानाव्यात.'
+              )}
+            </p>
+          </div>
+          <figure className="mascot-figure">
+            <img
+              src="/swadhar-mitra.jpg"
+              alt={t('home.mascotAlt')}
+              width={176}
+              height={176}
+              decoding="async"
+            />
+            <figcaption className="mascot-badge">{t('home.mascotName')}</figcaption>
+          </figure>
+        </div>
       </div>
 
       <div className="cards">

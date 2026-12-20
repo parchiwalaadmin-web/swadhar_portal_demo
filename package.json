@@ -2,6 +2,7 @@
   "name": "swadhar-student-portal",
   "private": true,
   "scripts": {
+    "dev": "trap 'kill 0' INT TERM EXIT; npm --prefix backend run dev & npm --prefix frontend run dev & wait",
     "build": "npm --prefix frontend ci --include=dev && npm --prefix frontend run build && npm --prefix backend ci --include=dev && npm --prefix backend run build",
     "start": "npm --prefix backend start",
     "seed": "npm --prefix backend run seed"
